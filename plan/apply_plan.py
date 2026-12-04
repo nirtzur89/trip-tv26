@@ -32,8 +32,8 @@ vn_list='''  <ul class="stops2">
     <li><span>✈ טיסה האנוי ← דה נאנג <span class="n">(מוזמן, 16.12, VJ511)</span></span><span class="n"></span></li>
     <li><span>הוי אן <span class="n">(16.12–21.12)</span></span><span class="n">5 לילות</span></li>
     <li><span>הואה <span class="n">(21.12–24.12)</span></span><span class="n">3 לילות</span></li>
-    <li><span>הו צ׳י מין סיטי (סייגון) <span class="n">(24.12–27.12)</span></span><span class="n">3 לילות</span></li>
-    <li><span>קאן תו, דלתת המקונג <span class="n">(27.12–28.12)</span></span><span class="n">לילה אחד</span></li>
+    <li><span>הו צ׳י מין סיטי (סייגון) <span class="n">(24.12–26.12)</span></span><span class="n">2 לילות</span></li>
+    <li><span>קאן תו, דלתת המקונג <span class="n">(26.12–28.12)</span></span><span class="n">2 לילות</span></li>
     <li><span>סייגון, ליד שדה התעופה <span class="n">(28.12–29.12)</span></span><span class="n">לילה אחד</span></li>
     <li><span>✈ טיסה סייגון ← פוקט <span class="n">(29.12, יום לפני סוף הוויזה)</span></span><span class="n"></span></li>
   </ul>
