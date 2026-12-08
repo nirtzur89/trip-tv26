@@ -164,7 +164,7 @@ P=[
  (E,'רחוב ההליכה Nguyen Hue','Nguyen Hue Walking Street Ho Chi Minh City','ערב חג המולד: אורות, קישוטים והמון אנשים. לשמור על התיק.','o','Nguyen Hue Walking Street'),
 ]),
 ('2026-12-25','saigon','hcm1','סייגון: מוזיאון המלחמה בבוקר, שוק בן תאן אחר הצהריים, וערב על גג עם נוף.',[
- (B,'War Remnants Museum','War Remnants Museum Ho Chi Minh City','מוזיאון חזק וקשה לצפייה. שעה וחצי. אפשר לדלג על הקומה העליונה.',''),
+ (B,'War Remnants Museum','War Remnants Museum Ho Chi Minh City','מוזיאון חזק וקשה לצפייה. שעה וחצי. אפשר לדלג על הקומה העליונה.','','War Remnants Museum'),
  (A,'Ben Thanh Market','Ben Thanh Market','השוק המרכזי, אחרי מנוחה בצהריים. מתמקחים, ומתחילים מחצי מהמחיר.','o','Ben Thanh Market'),
  (E,'משקה עם נוף: Saigon Saigon Rooftop Bar','Saigon Saigon Rooftop Bar Caravelle Hotel','בר ותיק על גג מלון Caravelle, מול בית האופרה. עולים במעלית.','o'),
 ]),
