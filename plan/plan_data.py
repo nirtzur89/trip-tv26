@@ -201,16 +201,18 @@ P=[
 ]),
 ('2027-01-04','khaolak','khaolak',None,[
  (B,'מפרץ פאנג נגה בסירה פרטית','Surakul Pier Phang Nga','איסוף ב-6:45. לסגור מראש רכב, סירה עם גג ומושבים עם משענת, עזרה בעלייה לסירה ומסלול קצר במים שקטים. חוזרים בצהריים.','b','מפרץ פאנג נגה'),
- (E,'שקיעה בחוף White Sand','White Sand Beach Khao Lak','ארוחת ערב על החול, כ-20 דקות מהמלון.','o','חוף White Sand'),
+]),
+('2027-01-05','khaolak','khaolak',None,[
+ (N,'חוף White Sand','White Sand Beach Khao Lak','ארוחת צהריים על החול.','o','חוף White Sand'),
+ (E,'שקיעה בכף פקראנג','Pakarang Cape Khao Lak','','o'),
 ]),
 # ---- Khao Sok (proposal) ----
-('2027-01-05','khaosok','khaosok',None,[]),
 ('2027-01-06','khaosok','khaosok',None,[
- (B,'אגם צ׳או לאן בסירה פרטית','Ratchaprapha Dam pier Cheow Lan Lake','המקום היפה באזור. לסגור מראש רכב וסירה פרטית עם גג, וארוחת צהריים בבית צף. כ-6 שעות.','b','אגם צ׳או לאן'),
+ (A,'רפסודת במבוק בנהר סוק','Khao Sok Bamboo Rafting','כשעה על המים, בקצב איטי.','ob','רפסודת במבוק'),
+ (A,'הליכה קצרה בפארק','Khao Sok National Park Visitor Center','רק תחילת השביל הראשי, וחוזרים באותה דרך.','o','הפארק הלאומי קאו סוק'),
 ]),
 ('2027-01-07','khaosok','khaosok',None,[
- (B,'רפסודת במבוק בנהר סוק','Khao Sok Bamboo Rafting','כשעה על המים, בקצב איטי.','ob','רפסודת במבוק'),
- (B,'הליכה קצרה בפארק','Khao Sok National Park Visitor Center','רק תחילת השביל הראשי, וחוזרים באותה דרך.','o','הפארק הלאומי קאו סוק'),
+ (B,'אגם צ׳או לאן בסירה פרטית','Ratchaprapha Dam pier Cheow Lan Lake','המקום היפה באזור. לסגור מראש רכב וסירה פרטית עם גג, וארוחת צהריים בבית צף. כ-6 שעות.','b','אגם צ׳או לאן'),
 ]),
 # ---- Krabi (proposal) ----
 ('2027-01-08','krabi','krabi',None,[
