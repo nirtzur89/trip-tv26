@@ -253,13 +253,13 @@ P=[
 # ---- Bangkok, end ----
 ('2027-01-17','bangkok2','bkk2',None,[]),
 ('2027-01-18','bangkok2','bkk2',None,[
- (E,'ערב ב-Asiatique או ב-ICONSIAM','ICONSIAM Bangkok','שניהם על הנהר. מהמלונות שעל הנהר מגיעים בסירה.','o'),
+ (E,'ערב ב-Asiatique או ב-ICONSIAM','ICONSIAM Bangkok','שניהם על הנהר. יש סירה חינם מהמלון, שעות בקבלה.','o'),
 ]),
 ('2027-01-19','bangkok2','bkk2','הארמון המלכותי בבוקר, ובריכה אחר הצהריים.',[
  (B,'הארמון המלכותי ו-Wat Phra Kaew','The Grand Palace Bangkok','האתר החשוב בבנגקוק. להגיע ב-8:30 עם הפתיחה ולהגביל לשעתיים, כי חם וצפוף. מכנסיים ארוכים וכתפיים מכוסות.',''),
  (B,'Wat Pho · הבודהה השוכב','Wat Pho Bangkok','10 דקות הליכה מהארמון. שטוח ונוח.','o'),
  (B,'Wat Arun','Wat Arun Bangkok','מעבורת של 3 דקות מהמזח שליד Wat Pho. רואים אותו יפה גם מהמעבורת. בלי לטפס על המדרגות התלולות.','o'),
- (A,'בריכה ומנוחה','Chatrium Hotel Riverside Bangkok','','o'),
+ (A,'בריכה ומנוחה','The Salil Hotel Riverside Bangkok','','o'),
 ]),
 ('2027-01-20','bangkok2','bkk2',None,[
  (B,'בית ג׳ים תומפסון או עיסוי אחרון','Jim Thompson House Museum Bangkok','בוקר קל. חוזרים למלון עד הצהריים, לארוז ולנוח.','o'),
