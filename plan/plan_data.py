@@ -237,14 +237,14 @@ P=[
  (N,'תצפית Samet Nangshe','Samet Nangshe Viewpoint','עצירה של שעה ורבע, 12:33–13:48. עולים בהסעה של המקום, לא ברגל.',''),
 ]),
 ('2027-01-13','samui','samui',None,[
- (B,'חוף ובריכה','Choeng Mon Beach Koh Samui','מפרץ מוגן עם מים רדודים. שוחים רק כשהים רגוע.','o','Choeng Mon Beach'),
+ (B,'חוף ובריכה','Bophut Beach Koh Samui','החוף של המלון. שוחים רק כשהים רגוע.','o'),
 ]),
 ('2027-01-14','samui','samui',None,[
  (B,'מקדש פלאי לאם','Wat Plai Laem Koh Samui','מקדש צבעוני על אגם. כתפיים וברכיים מכוסות.','','Wat Plai Laem'),
  (B,'הבודהה הגדול','Wat Phra Yai Big Buddha Koh Samui','קרוב מאוד לפלאי לאם. רואים אותו יפה גם מלמטה, בלי לעלות במדרגות.','o','Big Buddha'),
 ]),
 ('2027-01-15','samui','samui',None,[
- (E,'שוק יום שישי בכפר הדייגים','Fisherman\'s Village Bophut Koh Samui','בערך 17:00–23:00, רק בימי שישי. להגיע ב-17:00, לפני הצפיפות.','','Village'),
+ (E,'שוק יום שישי בכפר הדייגים','Fisherman\'s Village Bophut Koh Samui','בערך 17:00–23:00, רק בימי שישי. להגיע ב-17:00, לפני הצפיפות. בהליכה מהמלון.','','Village'),
 ]),
 ('2027-01-16','samui','samui',None,[
  (A,'עיסוי ואריזה','Bophut Beach Koh Samui','יום אחרון על החוף.','o'),
