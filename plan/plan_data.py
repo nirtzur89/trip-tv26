@@ -216,10 +216,10 @@ P=[
 ]),
 # ---- Krabi (proposal) ----
 ('2027-01-08','krabi','krabi',None,[
- (E,'ארוחת ערב ב-Thai Me','Thai Me Restaurant Klong Muang Krabi','','o','Thai Me'),
+ (E,'ארוחת ערב ב-Kodam Kitchen','Kodam Kitchen Ao Nang Krabi','כדאי להגיע מוקדם, לפני התור.','o','Kodam Kitchen'),
 ]),
 ('2027-01-09','krabi','krabi',None,[
- (B,'חוף ובריכה','Klong Muang Beach Krabi','','o'),
+ (B,'חוף ובריכה','Ao Nang Beach Krabi','','o'),
  (A,'שיט בנהר קראבי','Khao Khanab Nam Krabi','שעה וחצי בלונגטייל בין המנגרובים.','','נהר קראבי'),
  (E,'ארוחת ערב ב-Ruen Mai','Ruen Mai Restaurant Krabi','גן טרופי ואוכל דרומי מצוין.','','Ruen Mai'),
  (E,'שוק סוף השבוע של קראבי','Krabi Walking Street','שישי עד ראשון מ-17:00, במרכז העיר.','o'),
@@ -232,7 +232,7 @@ P=[
  (B,'או: הבריכה הירוקה','Emerald Pool Sa Morakot Krabi','רק הבריכה, בלי המעיינות החמים. שעה וחצי נסיעה לכל כיוון, 800 מטר הליכה שטוחה, וכניסה חלקה למים. להגיע ב-8:00.','o','הבריכה הירוקה'),
 ]),
 ('2027-01-12','krabi','krabi',None,[
- (B,'חוף ובריכה','Klong Muang Beach Krabi','יום אחרון על החוף, ואריזה.','o'),
+ (A,'חוף אחרון ואריזה','Ao Nang Beach Krabi','אחרי הצ׳ק-אאוט מ-Avani.','o'),
 ]),
 # ---- Koh Lanta (proposal) ----
 ('2027-01-13','lanta','lanta',None,[]),
