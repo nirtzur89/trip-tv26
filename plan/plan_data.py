@@ -216,6 +216,7 @@ P=[
 ]),
 # ---- Krabi (proposal) ----
 ('2027-01-08','krabi','krabi',None,[
+ (B,'מקדש Wat Rat Uppatham','Wat Rat Uppatham Wat Bang Riang Phang Nga','עצירה של חצי שעה בדרך לקראבי, 9:50–10:20. כתפיים וברכיים מכוסות.',''),
  (E,'ארוחת ערב ב-Kodam Kitchen','Kodam Kitchen Ao Nang Krabi','כדאי להגיע מוקדם, לפני התור.','o','Kodam Kitchen'),
 ]),
 ('2027-01-09','krabi','krabi',None,[
